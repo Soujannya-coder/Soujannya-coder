@@ -1,86 +1,118 @@
  <div align="center">
 
-<img src="YOUR-BANNER-IMAGE-URL" width="100%" />
+# SOUJANNNYA DEB
 
-# <span style="color:#39FF14;">Soujannya Deb</span>
+### `Software Engineer` · `Python Backend` · `Applied AI`
 
-### Software Engineer | Python Backend | Applied AI
+**Building intelligent applications and reliable backend systems.**
 
-`> Building intelligent systems, one commit at a time_`
-
-[LinkedIn](https://linkedin.com/in/soujannya-deb/) · [GitHub](https://github.com/Soujannya-coder)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=39FF14)](https://linkedin.com/in/soujannya-deb/)
+[![GitHub](https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=39FF14)](https://github.com/Soujannya-coder)
 
 </div>
 
 ---
 
-## <span style="color:#39FF14;">01 / ABOUT ME</span>
+### `01 / ABOUT ME`
 
 ```python
-class Soujannya:
+class SoujannyaDeb:
     role = "Software Engineer"
     company = "Tata Consultancy Services"
 
     interests = [
-        "Applied AI",
         "Python Backend Engineering",
+        "Applied AI",
         "LLM Applications",
-        "Multi-Agent Systems",
-        "RAG"
+        "RAG & Multi-Agent Systems"
     ]
 
     currently_building = "ResolveAI"
 ```
 
-- Developing backend applications and AI-powered solutions.
-- Exploring LLM orchestration, RAG and multi-agent workflows.
-- Smart India Hackathon 2022 National Finalist — Team Lead.
+- Software Engineer at **Tata Consultancy Services**.
+- Interested in building scalable backend applications and AI-powered solutions.
+- Exploring LLM orchestration, Retrieval-Augmented Generation and multi-agent workflows.
+- Smart India Hackathon 2022 National Finalist — led a team of 6.
 
-## <span style="color:#39FF14;">02 / TECH STACK</span>
+---
 
-![Python](https://img.shields.io/badge/Python-000000?style=for-the-badge&logo=python&logoColor=39FF14)
-![FastAPI](https://img.shields.io/badge/FastAPI-000000?style=for-the-badge&logo=fastapi&logoColor=39FF14)
-![LangGraph](https://img.shields.io/badge/LangGraph-000000?style=for-the-badge&logo=graphql&logoColor=39FF14)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-000000?style=for-the-badge&logo=postgresql&logoColor=39FF14)
-![MongoDB](https://img.shields.io/badge/MongoDB-000000?style=for-the-badge&logo=mongodb&logoColor=39FF14)
-![Docker](https://img.shields.io/badge/Docker-000000?style=for-the-badge&logo=docker&logoColor=39FF14)
-![Kafka](https://img.shields.io/badge/Kafka-000000?style=for-the-badge&logo=apachekafka&logoColor=39FF14)
-![Git](https://img.shields.io/badge/Git-000000?style=for-the-badge&logo=git&logoColor=39FF14)
+### `02 / TECH STACK`
 
-## <span style="color:#39FF14;">03 / FEATURED PROJECTS</span>
+**Languages & Backend**
 
-### `01` ResolveAI
+![Python](https://img.shields.io/badge/Python-000000?style=flat-square&logo=python&logoColor=39FF14)
+![SQL](https://img.shields.io/badge/SQL-000000?style=flat-square&logo=postgresql&logoColor=39FF14)
+![FastAPI](https://img.shields.io/badge/FastAPI-000000?style=flat-square&logo=fastapi&logoColor=39FF14)
+![Pydantic](https://img.shields.io/badge/Pydantic-000000?style=flat-square&logo=pydantic&logoColor=39FF14)
 
+**AI & LLM Engineering**
+
+![LangChain](https://img.shields.io/badge/LangChain-000000?style=flat-square&logo=chainlink&logoColor=39FF14)
+![LangGraph](https://img.shields.io/badge/LangGraph-000000?style=flat-square&logo=graphql&logoColor=39FF14)
+![RAG](https://img.shields.io/badge/RAG-000000?style=flat-square&logoColor=39FF14)
+![Agno](https://img.shields.io/badge/Agno-000000?style=flat-square&logoColor=39FF14)
+![LiteLLM](https://img.shields.io/badge/LiteLLM-000000?style=flat-square&logoColor=39FF14)
+![MCP](https://img.shields.io/badge/MCP-000000?style=flat-square&logoColor=39FF14)
+
+**Databases & Tools**
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-000000?style=flat-square&logo=postgresql&logoColor=39FF14)
+![MongoDB](https://img.shields.io/badge/MongoDB-000000?style=flat-square&logo=mongodb&logoColor=39FF14)
+![Docker](https://img.shields.io/badge/Docker-000000?style=flat-square&logo=docker&logoColor=39FF14)
+![Apache Kafka](https://img.shields.io/badge/Kafka-000000?style=flat-square&logo=apachekafka&logoColor=39FF14)
+![Git](https://img.shields.io/badge/Git-000000?style=flat-square&logo=git&logoColor=39FF14)
+![GitHub](https://img.shields.io/badge/GitHub-000000?style=flat-square&logo=github&logoColor=39FF14)
+
+---
+
+### `03 / FEATURED PROJECTS`
+
+#### 01. ResolveAI
 **AI-Powered Customer Support & Resolution Platform**
 
-Building an AI-powered platform for ticket management, knowledge retrieval and contextual customer query resolution.
+Building an AI-powered customer support platform focused on ticket management, knowledge retrieval and contextual query resolution.
 
-`Python` `FastAPI` `LangGraph` `PostgreSQL` `pgvector` `Gemini API`
+**Tech:** Python · FastAPI · React · TypeScript · LangGraph · PostgreSQL · pgvector · Gemini API
 
-### `02` Autonomous Multi-Agent Task Execution Platform
+#### 02. Autonomous Multi-Agent Task Execution Platform
 
-A multi-agent application with Planner, Executor and Validator agents for task decomposition, execution, validation and persistent memory.
+An AI-driven task execution platform featuring Planner, Executor and Validator agents for task decomposition, coordinated execution and result validation.
 
-`Python` `FastAPI` `LangGraph` `MongoDB`
+**Tech:** Python · FastAPI · LangGraph · MongoDB
 
-## <span style="color:#39FF14;">04 / ACHIEVEMENTS</span>
+---
 
-- Smart India Hackathon 2022 — National Finalist.
+### `04 / EXPERIENCE & ACHIEVEMENTS`
+
+**Software Engineer — Tata Consultancy Services**
+
+February 2025 – Present
+
+- Working with Python backend technologies and AI/LLM engineering tools.
+- Recipient of the **Best Team Award twice** at TCS.
+
+**Smart India Hackathon 2022**
+
+- National Finalist.
 - Led a team of 6 members.
-- Best Team Award at TCS — Received twice.
 
-## <span style="color:#39FF14;">05 / EDUCATION</span>
+---
 
-**B.Tech, Computer Science and Engineering (Data Science)**
+### `05 / EDUCATION`
 
-MCKV Institute of Engineering | 2020–2024
+**B.Tech — Computer Science and Engineering (Data Science)**
 
-CGPA: 8.61 / 10
+MCKV Institute of Engineering · 2020–2024
+
+**CGPA:** 8.61 / 10
 
 ---
 
 <div align="center">
 
-`< BUILD. LEARN. REPEAT. />`
+### `> BUILD. LEARN. REPEAT.`
+
+**Thanks for visiting my profile.**
 
 </div>
